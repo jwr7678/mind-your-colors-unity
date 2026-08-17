@@ -1,0 +1,13 @@
+* text=auto
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.asset binary
+*.npy binary
+*.meta whitespace=-trailing-space
+*.unity whitespace=-trailing-space
+*.prefab whitespace=-trailing-space
+*.mat whitespace=-trailing-space
+*.flare whitespace=-trailing-space
+*.shader whitespace=-trailing-space
